@@ -53,3 +53,4 @@
    dotnet restore
    dotnet ef database update
    dotnet ru
+n
