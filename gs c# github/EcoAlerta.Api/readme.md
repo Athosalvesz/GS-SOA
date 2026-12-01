@@ -50,3 +50,14 @@
 1. Acesse a pasta do projeto:
    ```bash
    cd EcoAlerta.Api
+   dotnet restore
+   dotnet ef database update
+   dotnet run
+
+
+
+
+
+
+
+
