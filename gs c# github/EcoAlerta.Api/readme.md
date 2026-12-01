@@ -52,12 +52,4 @@
    cd EcoAlerta.Api
    dotnet restore
    dotnet ef database update
-   dotnet run
-
-
-
-
-
-
-
-
+   dotnet ru
